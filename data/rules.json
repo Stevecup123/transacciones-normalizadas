@@ -1,0 +1,54 @@
+{
+    "valid_currencies": ["USD", "EUR", "GBP", "MXN", "COP"],
+    "valid_statuses": ["SUCCESS", "FAILED", "PENDING"],
+    "date_formats": [
+        "%Y-%m-%d %H:%M:%S",
+        "%d/%m/%Y %H:%M",
+        "%Y-%m-%dT%H:%M:%SZ",
+        "%Y-%m-%dT%H:%M:%S"
+    ],
+    "field_mappings": {
+        "source_1": {
+            "id": "id",
+            "amount": "amount",
+            "currency": "currency",
+            "timestamp": "timestamp",
+            "status": "status"
+        },
+        "source_2": {
+            "id": "transaction_id",
+            "amount": "total",
+            "currency": "currency_code",
+            "timestamp": "created_at",
+            "status": "state"
+        },
+        "source_3": {
+            "id": "ref",
+            "amount": "amount",
+            "currency": "currency",
+            "timestamp": "date",
+            "status": "result"
+        }
+    },
+    "status_mapping": {
+        "completed": "SUCCESS",
+        "COMPLETED": "SUCCESS",
+        "OK": "SUCCESS",
+        "ok": "SUCCESS",
+        "success": "SUCCESS",
+        "SUCCESS": "SUCCESS",
+        "failed": "FAILED",
+        "FAILED": "FAILED",
+        "error": "FAILED",
+        "ERROR": "FAILED",
+        "pending": "PENDING",
+        "PENDING": "PENDING"
+    },
+    "currency_mapping": {
+        "usd": "USD",
+        "eur": "EUR",
+        "gbp": "GBP",
+        "mxn": "MXN",
+        "cop": "COP"
+    }
+}
