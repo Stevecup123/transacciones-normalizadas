@@ -1,11 +1,8 @@
-# 📊 Sistema de Normalización de Transacciones Multifuente
+# Sistema de Normalización de Transacciones Multifuente
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![Tkinter](https://img.shields.io/badge/Tkinter-GUI-green.svg)](https://docs.python.org/3/library/tkinter.html)
-[![Matplotlib](https://img.shields.io/badge/Matplotlib-3.5%2B-orange.svg)](https://matplotlib.org/)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+**Python · Tkinter · Matplotlib · License**
 
-> **Sistema inteligente para normalizar, validar y analizar transacciones provenientes de múltiples fuentes con estructuras heterogéneas.**
+Sistema inteligente para normalizar, validar y analizar transacciones provenientes de múltiples fuentes con estructuras heterogéneas.
 
 ---
 
@@ -53,6 +50,7 @@ Proporcionar una solución unificada que transforme datos dispares en un formato
 ## ✨ Características Principales
 
 ### 🔄 Normalización Inteligente
+
 - **Detección automática de fuente**: Identifica el origen de cada transacción (3 formatos diferentes soportados)
 - **Conversión de montos**: Maneja diferentes formatos numéricos (100.50, €99,99, 10050)
 - **Normalización de monedas**: Convierte códigos y símbolos a formato ISO 4217 (USD, EUR, GBP, MXN, COP)
@@ -60,23 +58,27 @@ Proporcionar una solución unificada que transforme datos dispares en un formato
 - **Mapeo de estados**: Convierte estados dispares a un conjunto estándar (SUCCESS, FAILED, PENDING)
 
 ### ✅ Validación Robusta
-- **8 reglas de validación** implementadas:
-  1. Campos obligatorios (8 campos requeridos)
-  2. ID único y no vacío
-  3. Monto positivo (> 0)
-  4. Moneda válida (lista aprobada)
-  5. Formato ISO 8601
-  6. Estado permitido
-  7. customer_id alfanumérico (3-20 caracteres)
-  8. merchant_id alfanumérico (3-20 caracteres)
+
+**8 reglas de validación implementadas:**
+
+1. Campos obligatorios (8 campos requeridos)
+2. ID único y no vacío
+3. Monto positivo (> 0)
+4. Moneda válida (lista aprobada)
+5. Formato ISO 8601
+6. Estado permitido
+7. customer_id alfanumérico (3-20 caracteres)
+8. merchant_id alfanumérico (3-20 caracteres)
 
 ### 📊 Métricas Avanzadas
+
 - **Estadísticas generales**: Total de transacciones, válidas vs inválidas, porcentajes
 - **Análisis financiero**: Monto total, promedio, comisiones e impuestos
 - **Distribuciones**: Por estado, moneda, categoría, fuente
 - **Rangos temporales**: Fechas de inicio y fin del conjunto de datos
 
 ### 🎨 Interfaz Moderna
+
 - **Diseño profesional**: Tarjetas de métricas, colores personalizados, tipografía moderna
 - **Navegación por pestañas**: Resumen General, Transacciones Válidas, Transacciones Inválidas
 - **Visualización de datos**: Gráficos de barras y circulares con Matplotlib
@@ -88,3 +90,19 @@ Proporcionar una solución unificada que transforme datos dispares en un formato
 ## 🏗️ Arquitectura del Sistema
 
 ### Pipeline de Procesamiento
+
+```mermaid
+graph LR
+    A[Fuentes de Datos] --> B[Normalizador]
+    B --> C[Validador]
+    C --> D[Métricas]
+    D --> E[Visualizador]
+    E --> F[Exportador]
+    
+    B --> G[Detección de Formato]
+    G --> H[Estandarización]
+    H --> I[Normalización]
+    
+    C --> J[8 Reglas de Validación]
+    J --> K[Válidas]
+    J --> L[Inválidas]

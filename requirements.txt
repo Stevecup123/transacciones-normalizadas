@@ -1,2 +1,6 @@
-matplotlib>=3.5.0
-pillow>=9.0.0
+# requirements.txt
+tkinter
+matplotlib
+openai
+python-dotenv
+pyyaml
